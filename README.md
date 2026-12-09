@@ -2,7 +2,7 @@
 
 A simulated trading app built with Flutter: live watchlists, a market overview, a Buy/Sell ticket and a portfolio with live P&L. There is **no real backend**. A mock market-data feed produces the prices and is the single source of price data for the whole app.
 
-**Walkthrough video: [Link]((https://drive.google.com/file/d/1YsRtjiyPCcUrI3OnDheYl62v-wYVAfNd/view?usp=sharing))
+**Walkthrough video:** [Watch the demo on Google Drive](https://drive.google.com/file/d/1YsRtjiyPCcUrI3OnDheYl62v-wYVAfNd/view?usp=sharing)
 
 ## Run it
 
